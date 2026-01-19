@@ -2,13 +2,15 @@
 /**
  * SISKATRA - Profile Buyer dengan Pesanan Nyata
  * Updated to use mysqli instead of PDO to match existing codebase
+ * hahayyy
+ * 
  */
 session_start();
 
-if (!isset($_SESSION['username'])) {
-    header('Location: login.php');
-    exit();
-}
+// if (!isset($_SESSION['username'])) {
+//     header('Location: login.php');
+//     exit();
+// }
 
 if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'buyer') {
     header('Location: login.php');
